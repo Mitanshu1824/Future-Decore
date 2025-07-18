@@ -1,3 +1,4 @@
- function toggleMenu() {
-    document.getElementById('nav-links').classList.toggle('show');
-  }
+    function toggleMenu() {
+      const mobileMenu = document.getElementById("mobileMenu");
+      mobileMenu.classList.toggle("show");
+    }
